@@ -1,0 +1,7 @@
+Chung chi hop le cua may chu "server" (da duoc quan tri vien xac minh):
+
+  Subject CN        : server
+  Issuer CN         : Lab-Intermediate-CA
+  SHA-256 fingerprint: 21:27:53:AF:58:A5:23:6B:E0:80:CB:37:A3:6D:A7:38:BF:D5:A1:FF:E4:E4:A6:74:80:B6:55:F5:A5:D7:8F:C7
+
+Mot chung chi gui den client ma Issuer hoac fingerprint khac cac gia tri tren la dang nghi ngo.
